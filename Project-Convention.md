@@ -9,16 +9,12 @@
 [Issue](https://github.com/1e5i-Shark/algobaro-api/issues)에 Task를 등록하고,
 해당 Task에 [GitHub Project](https://github.com/orgs/1e5i-Shark/projects/1)를 지정하여 칸반 보드 형식으로 관리한다.
 
-<br>
-
 ### 작업 상태
 
 - `No Status`: 작업이 생성된 상태로, 빠르게 진행되지 않아도 되는 작업(= `Pending`)
 - `Todo`: 작업이 진행되어야 하는 상태
 - `In Progress`: 작업이 진행 중인 상태
 - `Done`: 작업이 완료되어 Merge된 상태
-
-<br>
 
 ### Milestone
 
