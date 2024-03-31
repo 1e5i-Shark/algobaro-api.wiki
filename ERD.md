@@ -1,1 +1,3 @@
-ERD 입니더
+# ERD
+
+![ERD](images/erd.png)
