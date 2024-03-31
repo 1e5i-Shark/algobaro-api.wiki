@@ -5,7 +5,6 @@
 - [[ Rest API Message Protocol | Rest-API-Message-Protocol ]]
 - [[ WebSocket Message Protocol | WebSocket-Message-Protocol ]]
 - [[ Room Life Cycle | Room-Life-Cycle ]]
-- ogu
-    - [[ Stack | Stack ]]
-    - [[ System Architecture | System-Architecture ]]
-    - [[ ERD | ERD ]]
+- [[ Stack | Stack ]]
+- [[ System Architecture | System-Architecture ]]
+- [[ ERD | ERD ]]
