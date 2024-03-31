@@ -6,18 +6,19 @@ Welcome to the algobaro-api wiki!
 
 ## Table of Contents
 
-- [[ Service Introduce | Service-Introduce ]]
-- [[ Project Convention | Project-Convention ]]
-
-- [[ API Specification | API-Specification ]]
-- [[ Rest API Message Protocol | Rest-API-Message-Protocol ]]
-- [[ WebSocket Message Protocol | WebSocket-Message-Protocol ]]
-
-- [[ Room Life Cycle | Room-Life-Cycle ]]
-
-- [[ Stack | Stack ]]
-- [[ System Architecture | System-Architecture ]]
-- [[ ERD | ERD ]]
+- 오
+    - [[ Service Introduce | Service-Introduce ]]
+    - [[ Project Convention | Project-Convention ]]
+- 구
+    - [[ API Specification | API-Specification ]]
+    - [[ Rest API Message Protocol | Rest-API-Message-Protocol ]]
+    - [[ WebSocket Message Protocol | WebSocket-Message-Protocol ]]
+- 오
+    - [[ Room Life Cycle | Room-Life-Cycle ]]
+- 구
+    - [[ Stack | Stack ]]
+    - [[ System Architecture | System-Architecture ]]
+    - [[ ERD | ERD ]]
 
 <br>
 
