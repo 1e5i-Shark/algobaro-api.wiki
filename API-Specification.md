@@ -1,5 +1,3 @@
-# Api Specification
-
 특별한 경우가 아니면 `/api/v*`를 prefix로 사용하며, `v*`는 버전을 의미한다.
 
 | End Point                                    | Method | 설명                  |

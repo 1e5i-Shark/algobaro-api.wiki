@@ -1,5 +1,3 @@
-# Rest API Message Protocol
-
 아래의 내용은 Rest API 통신의 전반적인 규칙을 정의하며, 자세한 요청 및 응답에 대한 내용은 `Swagger`를 통해 정의한다.
 
 <br>

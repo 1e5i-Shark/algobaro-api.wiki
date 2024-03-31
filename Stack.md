@@ -1,5 +1,3 @@
-# Stack
-
 ## Core
 
 ![core](https://github.com/1e5i-Shark/algobaro-api/assets/87390396/4986a967-82c0-4776-8a8e-5040f5f5d6f4)

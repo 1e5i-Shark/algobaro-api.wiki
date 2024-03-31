@@ -1,5 +1,3 @@
-# WebSocket Message Protocol
-
 메시징 전송 프로토콜인 `STOMP`를 사용하여 실시간 통신을 위한 규칙을 정의한다.
 
 - 발행: `/publication/*`에 메시지를 발행하여 구독자에게 메시지를 전송

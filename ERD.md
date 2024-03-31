@@ -1,5 +1,3 @@
-# ERD
-
 ![ERD](images/erd.png)
 
 - `Rooms`: 방 정보

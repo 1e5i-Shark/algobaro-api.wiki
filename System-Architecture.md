@@ -1,5 +1,3 @@
-# System Architecture
-
 ## CI/CD
 
 ![CI/CD](https://github.com/1e5i-Shark/algobaro-api/assets/87390396/b4a8b3dc-1424-44a5-8981-81bd24457522)
