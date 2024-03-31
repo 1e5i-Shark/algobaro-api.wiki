@@ -6,7 +6,6 @@ Welcome to the algobaro-api wiki!
 
 ## Table of Contents
 
-- [[ HOME | Home ]]
 - [[ Service Introduce | Service-Introduce ]]
 - [[ Project Convention | Project-Convention ]]
 - [[ API Specification | API-Specification ]]
