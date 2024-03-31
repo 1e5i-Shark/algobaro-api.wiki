@@ -1,3 +1,6 @@
+# Api Specification
+
+특별한 경우가 아니면 `/api/v*`를 prefix로 사용하며, `v*`는 버전을 의미한다.
 
 | End Point                                    | Method | 설명                  |
 |----------------------------------------------|--------|---------------------|
@@ -20,3 +23,5 @@
 | /api/v1/solves/result/{roomShortUuid}        | GET    | 문제 풀이 결과 조회         |
 | /api/v1/solves/submission                    | POST   | 코드 제출               |
 | /api/v1/solves/submission-and-compile        | POST   | 코드 제출 및 테스트 케이스 컴파일 |
+
+자세한 내용은 `Swagger`를 통해 정의한다.
