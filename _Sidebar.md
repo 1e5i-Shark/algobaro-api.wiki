@@ -1,14 +1,14 @@
 - [[ HOME | Home ]]
-- 오
+- Overview
     - [[ Service Introduce | Service-Introduce ]]
     - [[ Project Convention | Project-Convention ]]
-- 구
+- Specification
     - [[ API Specification | API-Specification ]]
     - [[ Rest API Message Protocol | Rest-API-Message-Protocol ]]
     - [[ WebSocket Message Protocol | WebSocket-Message-Protocol ]]
-- 오
+- Domain Analysis
     - [[ Room Life Cycle | Room-Life-Cycle ]]
-- 구
+- System Design
     - [[ Stack | Stack ]]
     - [[ System Architecture | System-Architecture ]]
     - [[ ERD | ERD ]]
