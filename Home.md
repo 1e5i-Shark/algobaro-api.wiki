@@ -10,7 +10,7 @@ Welcome to the algobaro-api wiki!
     - [[ Service Introduce | Service-Introduce ]]
     - [[ Project Convention | Project-Convention ]]
 - 📝 Specification
-    - [[ API Specification | API-Specification ]]
+    - [[ Feature Specification | Feature-Specification ]]
     - [[ Rest API Message Protocol | Rest-API-Message-Protocol ]]
     - [[ WebSocket Message Protocol | WebSocket-Message-Protocol ]]
 - 🔬 Domain Analysis

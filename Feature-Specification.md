@@ -1,6 +1,6 @@
-특별한 경우가 아니면 `/api/v*`를 prefix로 사용하며, `v*`는 버전을 의미한다.
+## Rest API
 
-| End Point                                    | Method | 설명                  |
+| End Point                                    | Method | Description         |
 |----------------------------------------------|--------|---------------------|
 | /api/v1/auth/sign-in                         | POST   | 로그인                 |
 | /api/v1/auth/sign-up                         | POST   | 회원가입                |
@@ -22,4 +22,17 @@
 | /api/v1/solves/submission                    | POST   | 코드 제출               |
 | /api/v1/solves/submission-and-compile        | POST   | 코드 제출 및 테스트 케이스 컴파일 |
 
-자세한 내용은 `Swagger`를 통해 정의한다.
+요청 및 응답에 대한 상세한 내용은 `Swagger`를 통해 정의한다.
+
+## WebSocket
+
+| Publication Endpoint           | Description  |
+|--------------------------------|--------------|
+| /publication/chat/enter        | 방 입장         |
+| /publication/chat/quit         | 방 퇴장         |
+| /publication/chat/message      | 메시지 전송       |
+| /publication/chat/ready        | 준비 상태로 변경    |
+| /publication/chat/unready      | 준비 해제 상태로 변경 |
+| /publication/chat/change-host  | 방장 변경        |
+| /publication/chat/start-coding | 문제 풀이 시작     |
+| /publication/chat/end-coding   | 문제 풀이 종료     |
