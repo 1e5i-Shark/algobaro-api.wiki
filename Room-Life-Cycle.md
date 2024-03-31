@@ -1,8 +1,16 @@
 # Room Life Cycle
 
-방 생성 및 참여부터 풀이 종료까지의 흐름을 설명한다.
+방 생성 및 참여부터 풀이 종료까지의 기능은 절차적인 순서를 따르는 Statefull한 방식으로 진행된다.  
+기능 구현 전부터 프로세스 및 라이프 사이클을 사전에 구상하고, 이를 문서화하여 FE와 BE 개발자들이 협업을 원활하게 할 수 있도록 했다.  
+결과적으로 다음과 같이 플로우를 작성하고 이를 통해 기능을 구현하였다.
+
+## Flow Chart
 
 ![Room Life Cycle](images/algobaro-room-life-cycle.png)
+
+## Flow Description
+
+Rest API와 WebSocket 두 가지 통신 방식 모두 사용하여 필요한 기능을 호출하여 방 생성 및 참여부터 풀이 종료까지의 기능을 구현한다.
 
 1. 방 생성(API)
     - 방 생성 API(`/api/rooms`)를 통해 방 생성
