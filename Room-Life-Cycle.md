@@ -4,9 +4,13 @@
 기능 구현 전부터 프로세스 및 라이프 사이클을 사전에 구상하고, 이를 문서화하여 FE와 BE 개발자 간 협업을 원활하게 할 수 있도록 했다.  
 결과적으로 다음과 같이 플로우를 작성하고 이를 통해 기능을 구현하였다.
 
+<br>
+
 ## Flow Chart
 
 ![Room Life Cycle](images/algobaro-room-life-cycle.png)
+
+<br>
 
 ## Flow Description
 
