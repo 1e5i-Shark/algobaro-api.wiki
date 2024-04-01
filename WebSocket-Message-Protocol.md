@@ -5,6 +5,8 @@
 - 구독: `/subscription/*`에 메시지를 구독하여 발행된 메시지를 수신
     - `*`: 구독할 메시지의 채널(본 프로젝트에선 `roomShortUuid`를 사용하여 채널을 구분한다.)
 
+[Socket Test Client](https://github.com/hyoguoo/socket-test-client)를 통해 기본 연결 테스트를 수행할 수 있다.
+
 <br>
 
 ## Publication
