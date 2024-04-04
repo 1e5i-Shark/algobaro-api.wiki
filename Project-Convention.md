@@ -44,7 +44,7 @@
     - `Milestone`: 지정 X
 5. 코드 리뷰
     - 리뷰어는 코드 리뷰 후 `Approve` 또는 `Request changes` 선택
-    - `Request changes` 선택 시, 작업자는 변경 사항 반영 후 다시 `Pull Request` 생성
+    - `Request changes` 선택 시, 작업자는 변경 사항 반영 후 재요청
 6. Merge
     - 브랜치 규칙에 설정된 Approve 조건이 충족되면 작업자가 Merge 진행
     - `dev` 브랜치인 경우 `Rebase Merge`, `main` 브랜치인 경우 `Create a merge commit` 선택
