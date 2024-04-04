@@ -1,5 +1,3 @@
-# Algobaro API Wiki
-
 Welcome to the algobaro-api wiki!
 
 <br>
