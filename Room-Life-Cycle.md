@@ -6,7 +6,7 @@
 
 ## Flow Chart
 
-![Room Life Cycle](images/algobaro-room-life-cycle.png)
+![Room Life Cycle](https://github.com/user-attachments/assets/ddd0d135-85bf-41ca-a099-20b882c316ea)
 
 <br>
 
